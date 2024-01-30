@@ -1,1 +1,1 @@
-Welcome to the Notepad-Csharp wiki!
+Notepad-Csharp
